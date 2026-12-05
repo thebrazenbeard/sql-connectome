@@ -44,6 +44,8 @@ from .qualification import qualify_translation_to_postgresql
 from .sql_guard import SQLRejected
 from .sqlite_engine import validate_sqlite_readonly
 
+import utils.transport
+import utils.session
 app = FastAPI(title="SQL Connectome", version=__version__)
 SettingsDep = Annotated[Settings, Depends(get_settings)]
 
